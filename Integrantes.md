@@ -2,4 +2,4 @@
 
 * **Murilo Magalhaes**: Aluno de Ciência da Computação, ingressei no curso em 2019, atualmente estou no 4° Semestre e desde pequeno tenho contato com linguagens de programação, minha primeira experiência foi com a linguagem LUA e C/C++, desde então decidi me aprofundar mais no assunto. Hoje em dia tenho mais contato com Python e C/C++. Estou a procura de um estágio.
 
-> > Inglês - Nível: Avançado
+Inglês - Nível: Avançado
