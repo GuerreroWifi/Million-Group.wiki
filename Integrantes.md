@@ -1,0 +1,1 @@
+Lucas Guerrero Morlino: Aluno da Universidade Presbiteriana Mackenzie, cursando Ciência da Computação desde 2019, estou no 4° semestre e sempre fui muito acostumado a mexer em computadores e por esse meu interesse grande 
