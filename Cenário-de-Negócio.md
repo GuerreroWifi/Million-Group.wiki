@@ -1,3 +1,5 @@
+Primeira entrega do Projeto - (14/03/2021)
+
 Nosso projeto de vendas, é levar o nosso produto ( no caso os perfumes ), para os nossos clientes com a mais rápida entrega. Então nosso projeto tem em mente fazer a venda do produto e a entrega desse produto de forma mais rápida e segura.
 
 **As fronteiras do negócio:**
