@@ -11,4 +11,4 @@ Usuários:
 
 * Transportadora: A transportadora irá receber um comunicado para ir buscar o produto e os dados do cliente para em fim levar até a residência do nosso cliente; a transportadora também irá devolver a Million Group o código de rastreio para poder enviar ao cliente. Então a transportadora irá: Receber o Produto, Computar a Rota, Emitir o Rastreio e Transportar o Produto. Assim sendo: Receber o Produto - onde a transportadora irá buscar o pacote do cliente na empresa e os dados do cliente; Computar a rota - onde a transportadora irá fazer a rota mais rápida para mandar o produto ao cliente; Emitir o Rastreio - onde a transportadora irá mandar o código de rastreio para a empresa que mandará para o cliente; Transportar o Produto - onde a transportadora leva o pedido para o cliente receber seus produtos.
 
-![](https://i.imgur.com/g3Bi2J9.png)
+![Fluxo de Atividades](https://i.imgur.com/g3Bi2J9.png)
