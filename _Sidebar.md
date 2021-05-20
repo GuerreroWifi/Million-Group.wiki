@@ -19,6 +19,10 @@
 * [Protótipo UC001](https://github.com/GuerreroWifi/Million-Group/wiki/Protótipo-UC001)
 * [Protótipo UC002](https://github.com/GuerreroWifi/Million-Group/wiki/Protótipo-UC002)
 
+**DIAGRAMAS SEQUENCIAIS**
+
+
+
 **INTEGRANTES**
 
 * [Integrantes](https://github.com/GuerreroWifi/Million-Group/wiki/Integrantes)
