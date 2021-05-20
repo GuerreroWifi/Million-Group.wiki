@@ -1,0 +1,1 @@
+* Diagrama Sequencial: - Feito por Lucas Guerrero Morlino ![](https://i.imgur.com/IWFvTRI.jpg)
