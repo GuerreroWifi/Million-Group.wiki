@@ -1,1 +1,1 @@
-djkaiodoa
+* Protótipo da página Confirmação do Pedido; do projeto: - Feito por 
