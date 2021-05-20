@@ -21,4 +21,4 @@
 
 **INTEGRANTES**
 
-*[Integrantes](https://github.com/GuerreroWifi/Million-Group/wiki/Integrantes)
+* [Integrantes](https://github.com/GuerreroWifi/Million-Group/wiki/Integrantes)
