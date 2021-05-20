@@ -1,1 +1,1 @@
-dwadlawjkdwjaiodiopwa
+* Protótipo da página de Registro e Login do projeto: - Feito por Lucas Guerrero Morlino ![](https://i.imgur.com/Ej35cQV.png)
