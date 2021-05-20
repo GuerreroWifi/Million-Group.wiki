@@ -1,1 +1,1 @@
-* Diagrama Sequencial: - Feito por Lucas Guerrero Morlino ![](https://i.imgur.com/IWFvTRI.jpg)
+* Diagrama Sequencial Inicial UC002: - Feito por Lucas Guerrero Morlino ![](https://i.imgur.com/IWFvTRI.jpg)
