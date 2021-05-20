@@ -25,6 +25,7 @@
 **DIAGRAMAS SEQUENCIAIS**
 
 * [Diagrama Sequencial Inicial UC002](https://github.com/GuerreroWifi/Million-Group/wiki/Diagrama-Sequencial-Inicial-UC002)
+* [Diagrama Sequencial Inicial UC003](https://github.com/GuerreroWifi/Million-Group/wiki/Diagrama-Sequencial-Inicial-UC003)
 
 **INTEGRANTES**
 
