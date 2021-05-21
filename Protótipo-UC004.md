@@ -1,1 +1,1 @@
-* Protótipo da página Confirmação do Pedido; do projeto: - Feito por 
+* Protótipo da página Confirmação do Pedido do projeto: - Feito por Murilo Magalhaes TIA: 41925475 ![](https://i.imgur.com/jbVDRim.png)
