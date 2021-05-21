@@ -1,1 +1,1 @@
-* Diagrama Sequencial Inicial UC003: - Feito por 
+* Diagrama Sequencial Inicial UC003: - Feito por Murilo Magalhaes TIA: 41925475 ![](https://i.imgur.com/c8TLbqm.jpg)
