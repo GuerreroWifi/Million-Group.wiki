@@ -27,7 +27,7 @@
 * [Diagrama Sequencial Inicial UC002](https://github.com/GuerreroWifi/Million-Group/wiki/Diagrama-Sequencial-Inicial-UC002)
 * [Diagrama Sequencial Inicial UC003](https://github.com/GuerreroWifi/Million-Group/wiki/Diagrama-Sequencial-Inicial-UC003)
 * [Diagrama Sequencial Completo UC002 e Diagrama de Classe do Projeto](https://github.com/GuerreroWifi/Million-Group/wiki/Diagrama-Sequencial-Completo-UC002)
-* [Diagrama Sequencial Completo UC003 e Diagrama de Classe do Projeto](https://github.com/GuerreroWifi/Million-Group/wiki/Diagrama-Sequencial-Completo-UC003)
+* [Diagrama Sequencial Completo UC003 e Diagrama de Classe do Projeto](https://github.com/GuerreroWifi/Million-Group/wiki/Diagrama-Sequencial-Completo-UC003-e-Diagrama-de-Classe-do-Projeto)
 
 **INTEGRANTES**
 
