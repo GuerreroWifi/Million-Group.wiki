@@ -1,0 +1,1 @@
+* Diagrama Sequencial Completo UC002:![](https://i.imgur.com/ENVx1A9.jpg)
