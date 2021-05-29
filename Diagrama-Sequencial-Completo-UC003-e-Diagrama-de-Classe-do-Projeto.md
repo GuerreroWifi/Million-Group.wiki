@@ -1,2 +1,2 @@
-* Diagrama Sequencial Completo UC003: - Feito Por Murilo Magalhaes TIA: 41925475![](https://i.imgur.com/ZNcHRh7.jpg)
-* Diagrama de Classe do Projeto - UC003: - Feito Por Murilo Magalhaes TIA: 41925475![](https://i.imgur.com/m3XulVA.jpg)
+* Diagrama Sequencial Completo UC003 - Feito Por Murilo Magalhaes \tTIA: 41925475![](https://i.imgur.com/ZNcHRh7.jpg)
+* Diagrama de Classe do Projeto UC003 - Feito Por Murilo Magalhaes \tTIA: 41925475![](https://i.imgur.com/m3XulVA.jpg)
